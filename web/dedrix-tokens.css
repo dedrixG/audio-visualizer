@@ -1,0 +1,157 @@
+/* Dedrix Lab tokens for web apps. Canonical names follow brand-tokens.css. Dark is default; light is PROPOSED.
+   Includes every brand token and shared component token. Compatibility aliases are listed at the end of each block. */
+:root {
+  --dl-bg-base: #0B0712;
+  --dl-bg-window: #120B1E;
+  --dl-surface: #1A0B2E;
+  --dl-surface-alt: #231440;
+  --dl-surface-header: #160A29;
+  --dl-border: #3B2760;
+  --dl-primary: #7B3FC4;
+  --dl-primary-bright: #A774E6;
+  --dl-gold: #D4AF37;
+  --dl-gold-bright: #F0D27A;
+  --dl-text: #EDE7F6;
+  --dl-text-muted: #A99BC4;
+  --dl-text-on-accent: #0B0712;
+  --dl-success: #5FD08A;
+  --dl-warn: #F2B84B;
+  --dl-error: #FF6B7A;
+  --dl-text-on-primary: #FFFFFF;
+  --dl-ansi-black: #1A1029;
+  --dl-ansi-red: #FF6B7A;
+  --dl-ansi-green: #5FD08A;
+  --dl-ansi-yellow: #E6C35C;
+  --dl-ansi-blue: #8C7CFF;
+  --dl-ansi-magenta: #C792EA;
+  --dl-ansi-cyan: #6FD3E8;
+  --dl-ansi-white: #D9D1E8;
+  --dl-ansi-bright-black: #9486B0;
+  --dl-ansi-bright-red: #FF8F9B;
+  --dl-ansi-bright-green: #86E6A8;
+  --dl-ansi-bright-yellow: #F0D27A;
+  --dl-ansi-bright-blue: #A99BFF;
+  --dl-ansi-bright-magenta: #DDB4F5;
+  --dl-ansi-bright-cyan: #97E4F2;
+  --dl-ansi-bright-white: #F7F3FC;
+  --dl-site-bg: #07050C;
+  --dl-site-bg-2: #0D0818;
+  --dl-site-text: #E4DCF3;
+  --dl-site-muted: #A197B8;
+  --dl-site-dim: #6F6585;
+  --dl-site-violet: #A774E6;
+  --dl-site-violet-2: #7C4DD1;
+  --dl-site-cyan: #5EE7F2;
+  --dl-site-gold: #D4AF37;
+  --dl-glass-panel: rgba(20,13,34,.62);
+  --dl-glass-panel-2: rgba(12,8,22,.72);
+  --dl-line-violet: rgba(167,116,230,.26);
+  --dl-line-cyan: rgba(94,231,242,.45);
+  --dl-lab-bg: #0C0612;
+  --dl-lab-surface: #170C22;
+  --dl-lab-surface-2: #21122F;
+  --dl-lab-line: #3A2450;
+  --dl-lab-text: #EFE7F7;
+  --dl-lab-muted: #B3A3C6;
+  --dl-lab-purple: #7B3FBF;
+  --dl-lab-violet: #A774E6;
+  --dl-lab-gold: #D4AF37;
+  --dl-lab-gold-bright: #F0D27A;
+  --dl-nav-divider: rgba(167,116,230,.14);
+  --dl-nav-divider-soft: rgba(167,116,230,.12);
+  --dl-nav-divider-mobile: rgba(167,116,230,.18);
+  --dl-nav-hover: rgba(167,116,230,.08);
+  --dl-nav-hover-strong: rgba(167,116,230,.10);
+  --dl-nav-active: rgba(167,116,230,.15);
+  --dl-nav-pressed: rgba(167,116,230,.24);
+  --dl-scrim: rgba(11,7,18,.72);
+  --dl-hud-bg: #0B0712;
+  --dl-hud-ring: #97E4F2;
+  --dl-hud-bracket: #F2B84B;
+  --dl-font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --dl-font-ui: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --dl-font-mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", "Cascadia Code", Menlo, Consolas, monospace;
+  --dl-r-sm: 8px;
+  --dl-r-md: 10px;
+  --dl-r-lg: 12px;
+  --dl-r-card: 14px;
+  --dl-r-pill: 999px;
+  --dl-tap-min: 44px;
+  --dl-rail-width: 232px;
+  --dl-rail-width-collapsed: 56px;
+  --dl-rail-indicator: 2px;
+  --dl-space-xs: 4px;
+  --dl-space-sm: 8px;
+  --dl-space-md: 12px;
+  --dl-space-lg: 16px;
+  --dl-space-xl: 24px;
+  --dl-fs-label: 12px;
+  --dl-fs-sm: 14px;
+  --dl-fs-body: 16px;
+  --dl-fs-card-title: 20px;
+  --dl-fs-section: 28px;
+  --dl-fs-page: 40px;
+  --dl-fs-hero: 64px;
+  --dl-motion-card-hover-lift: 4px;
+  --dl-motion-button-hover-lift: 1px;
+  --dl-tracking-label: .12em;
+  --dl-morgan-bracket: #D4AF37;
+  --dl-morgan-crosshair: rgba(111,211,232,.35);
+  --dl-morgan-tracking-title: .42em;
+  --dl-morgan-tracking-cta: .28em;
+  --dl-lab-header-grad: linear-gradient(180deg, #1A0B2E, #120820);
+  --dl-shadow-card: inset 0 1px 0 rgba(255, 255, 255, .05), 0 24px 48px -28px #000;
+  --dl-shadow-menu: 0 10px 30px #000b;
+  --dl-glow-cyan: 0 0 24px -4px rgba(94, 231, 242, .45);
+  --dl-glow-violet: 0 0 28px -6px rgba(167, 116, 230, .55);
+  --dl-glow-gold: 0 0 22px rgba(212, 175, 55, .22);
+  --dl-glass: linear-gradient(180deg,rgba(20,13,34,.62),rgba(12,8,22,.72));
+  --dl-motion-hover: 200ms;
+  --dl-motion-data: 800ms;
+  --dl-motion-ambient: 40000ms;
+  --dl-motion-ease: ease;
+  --dl-cyan: var(--dl-ansi-cyan);
+  --dl-cyan-bright: var(--dl-ansi-bright-cyan);
+  --dl-indicator: var(--dl-rail-indicator);
+  --dl-muted: var(--dl-text-muted);
+  --dl-on-accent: var(--dl-text-on-accent);
+  --dl-violet: var(--dl-primary-bright);
+  --dl-tap: var(--dl-tap-min);
+  --dl-hover: var(--dl-motion-hover);
+}
+
+:root[data-theme="light"], [data-theme="light"] {
+  --dl-bg-base: #F6F2FB;
+  --dl-bg-window: #FFFFFF;
+  --dl-surface: #EFE8F8;
+  --dl-surface-alt: #E4D9F2;
+  --dl-surface-header: #F1EBF9;
+  --dl-border: #CDBFE0;
+  --dl-primary: #7B3FC4;
+  --dl-primary-bright: #5E2E9E;
+  --dl-gold: #7A5D0C;
+  --dl-gold-bright: #6B5009;
+  --dl-text: #1A0B2E;
+  --dl-text-muted: #5B4E73;
+  --dl-text-on-accent: #FFFFFF;
+  --dl-success: #186437;
+  --dl-warn: #744B00;
+  --dl-error: #B3261E;
+  --dl-ansi-cyan: #0E6E80;
+  --dl-ansi-bright-cyan: #0B5A6A;
+  --dl-cyan: var(--dl-ansi-cyan);
+  --dl-cyan-bright: var(--dl-ansi-bright-cyan);
+  --dl-indicator: var(--dl-rail-indicator);
+  --dl-muted: var(--dl-text-muted);
+  --dl-on-accent: var(--dl-text-on-accent);
+  --dl-violet: var(--dl-primary-bright);
+  --dl-tap: var(--dl-tap-min);
+  --dl-hover: var(--dl-motion-hover);
+}
+
+/* Reserve space before an asynchronous navigation module mounts. Add this class to the nav's host. */
+.dl-rail-host { flex: 0 0 var(--dl-rail-width); inline-size: var(--dl-rail-width); min-inline-size: 0; min-block-size: min(662px, 100dvh); }
+.dl-rail-host--collapsed { flex-basis: var(--dl-rail-width-collapsed); inline-size: var(--dl-rail-width-collapsed); }
+@media (max-width: 599px) {
+  .dl-rail-host, .dl-rail-host--collapsed { inline-size: 100%; flex: 0 0 auto; min-block-size: calc(66px + env(safe-area-inset-bottom, 0px)); }
+}
