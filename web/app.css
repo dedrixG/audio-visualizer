@@ -214,13 +214,13 @@ input[type="range"] {
   background: var(--dl-surface-alt);
   color: var(--dl-gold-bright);
   font: 600 0.9375rem/1.2 var(--dl-font-ui);
-  transition: border-color var(--dl-motion-hover), box-shadow var(--dl-motion-hover), background var(--dl-motion-hover), transform var(--dl-motion-hover);
+  transform: none;
+  transition: border-color var(--dl-motion-hover), box-shadow var(--dl-motion-hover), background var(--dl-motion-hover), color var(--dl-motion-hover);
 }
 
 .btn:hover:not(:disabled), .dl-btn:hover:not(:disabled) {
   border-color: rgba(111, 211, 232, 0.55);
   box-shadow: 0 0 24px -4px rgba(94, 231, 242, 0.35);
-  transform: translateY(-1px);
 }
 
 .btn.primary, .dl-btn--primary {
@@ -246,7 +246,11 @@ input[type="range"] {
   box-shadow: none;
 }
 
-.btn:active, .seg-btn:active, .dl-btn:active, .dl-chip:active, .dl-tab:active { transform: none; }
+.btn:active, .seg-btn:active, .dl-btn:active, .dl-chip:active, .dl-tab:active,
+.btn:hover, .seg-btn:hover, .dl-btn:hover, .dl-chip:hover, .dl-tab:hover,
+.timer-field select:hover, input[type="range"]:hover {
+  transform: none;
+}
 
 .btn:focus-visible, .seg-btn:focus-visible, .dl-btn:focus-visible, .dl-chip:focus-visible, .dl-tab:focus-visible,
 .timer-field select:focus-visible, input[type="range"]:focus-visible {
@@ -277,6 +281,7 @@ input[type="range"] {
   background: transparent;
   color: var(--dl-text);
   font: 500 0.875rem/1.2 var(--dl-font-ui);
+  transform: none;
   transition: background var(--dl-motion-hover), border-color var(--dl-motion-hover), color var(--dl-motion-hover);
 }
 
@@ -291,10 +296,18 @@ input[type="range"] {
   color: var(--dl-gold-bright);
 }
 
+.seg:not(.tabs) .seg-btn::before, .dl-chip::before {
+  content: "\2713";
+  color: var(--dl-gold-bright);
+  font-weight: 700;
+  visibility: hidden;
+}
+
 .seg-btn.on::before, .dl-chip[aria-pressed="true"]::before, .dl-chip.on::before {
   content: "\2713";
   color: var(--dl-gold-bright);
   font-weight: 700;
+  visibility: visible;
 }
 
 .seg.tabs {
@@ -409,6 +422,7 @@ input[type="range"] {
   content: "\2713";
   color: var(--dl-gold-bright);
   font-weight: 700;
+  visibility: visible;
 }
 
 .hint {
@@ -446,7 +460,6 @@ body.theme-mono { --accent: #e8eef7; --accent2: #8b93a7; }
   body.aod-mode.ui-hidden .chrome {
     transition-delay: 0s;
   }
-  .btn:hover, .dl-btn:hover { transform: none; }
 }
 
 @media (max-width: 640px) {

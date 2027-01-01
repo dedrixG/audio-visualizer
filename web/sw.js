@@ -1,4 +1,4 @@
-const CACHE = "audio-visualizer-v6";
+const CACHE = "audio-visualizer-v7";
 const ASSETS = [
   "./",
   "./index.html",

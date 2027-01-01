@@ -1188,7 +1188,7 @@
   }
 
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
-    const swUrl = "sw.js?v=6";
+    const swUrl = "sw.js?v=7";
     navigator.serviceWorker.register(swUrl).then(() => navigator.serviceWorker.getRegistrations()).then((regs) => {
       for (const reg of regs) {
         const worker = reg.active || reg.waiting || reg.installing;
