@@ -113,7 +113,9 @@
 
   function setSeg(id, attr, value) {
     document.querySelectorAll(`#${id} .seg-btn`).forEach((b) => {
-      b.classList.toggle("on", b.dataset[attr] === value);
+      const on = b.dataset[attr] === value;
+      b.classList.toggle("on", on);
+      if (b.hasAttribute("aria-pressed")) b.setAttribute("aria-pressed", String(on));
     });
   }
 
@@ -224,8 +226,10 @@
     document.body.classList.add("theme-" + live);
     if (state.style === "aod") document.body.classList.add("aod-mode");
     document.querySelectorAll("#themeSeg .seg-btn").forEach((b) => {
-      b.classList.toggle("on", b.dataset.theme === state.theme);
+      const on = b.dataset.theme === state.theme;
+      b.classList.toggle("on", on);
       b.classList.toggle("live", overriding && b.dataset.theme === live);
+      if (b.hasAttribute("aria-pressed")) b.setAttribute("aria-pressed", String(on));
     });
     const themeSeg = document.getElementById("themeSeg");
     if (themeSeg) themeSeg.classList.toggle("overridden", overriding);
@@ -1184,7 +1188,7 @@
   }
 
   if ("serviceWorker" in navigator && location.protocol !== "file:") {
-    const swUrl = "sw.js?v=5";
+    const swUrl = "sw.js?v=8";
     navigator.serviceWorker.register(swUrl).then(() => navigator.serviceWorker.getRegistrations()).then((regs) => {
       for (const reg of regs) {
         const worker = reg.active || reg.waiting || reg.installing;

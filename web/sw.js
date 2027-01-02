@@ -1,7 +1,8 @@
-const CACHE = "audio-visualizer-v5";
+const CACHE = "audio-visualizer-v8";
 const ASSETS = [
   "./",
   "./index.html",
+  "./dedrix-tokens.css",
   "./app.css",
   "./app.js",
   "./manifest.json",
